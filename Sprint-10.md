@@ -8,43 +8,29 @@
 
 **Scrum diarios:** Dias Miércoles y Viernes 20hs
 
-## Sprint 03 - Issues 
-* Issue #5: 
-* Issue #6: 
-* Issue #7: 
-* Issue #8: 
+## Sprint 10 - Issues 
+* Issue #27: Agrego fixture de Usuario/Destino/Vehiculo
+* Issue #28: Modificaciones en Viaje-Boton Delete de Viaje
+* Issue #29:  Creacion Reportes
 
 
 ## Scrum Diarios
  Miercoles 18/10
 
-    * Que hicimos? 
-    * Que vamos a hacer en los proximos dias? 
-    * Algo impide que realicemos la tarea? 
+    * Que hicimos? Agregamos fixture de Usuario/Destino/Vehiculo para poder realizar pruebas sin tener que cargar datos cada vez que se corre el Sistema.
+    * Que vamos a hacer en los proximos dias? Empezar a crear reportes para las entidades.
 
  Viernes 20/10
 
-    * Que hicimos? 
-    * Que vamos a hacer en los proximos dias? 
-    * Algo impide que realicemos la tarea? 
+    * Que hicimos? Instalamos la herramienta JasperSoft Studio para realizar reportes, empezamos a diseñar los mismos.
+    * Que vamos a hacer en los proximos dias? Seguir trabajando con los reportes, estuvimos tratando la posibilidad de realizar cambios en la entidad Viaje.
 
 Miercoles 25/10
 
-    * Que hicimos? Seguimos programando la entidad Vehiculo y ya lo podemos ver desde la interfaz.
-    * Que vamos a hacer en los proximos dias? Probar conexion con BD PostgreSQL y seguir trabajando en la relacion Usuario y Vehiculo.
-    * Algo impide que realicemos la tarea? No por el momento.
+    * Que hicimos? Diseñamos los reportes, comenzamos a realizar la implementacion de los mismos.
+    * Que vamos a hacer en los proximos dias? Modificaciones en la entidad Viaje, seguir trabajando con los reportes.
 
 Viernes 27/10
 
-    * Que hicimos? 
-    * Que vamos a hacer en los proximos dias? 
-    * Algo impide que realicemos la tarea? 
-
-## Retrospectiva
-
-
-## A mejorar
-
-
-
-## Problemas
+    * Que hicimos? Seguimos trabajando en la implementacion de los reportes, modificamos la entidad Viaje, se agrega boton Delete de Viaje.
+    * Que vamos a hacer en los proximos dias? Seguir trabajando con los reportes, comenzar a trabajar con el FrontEnd.
