@@ -8,7 +8,7 @@
 
 **Scrum diarios:** Dias Miércoles y Viernes 20hs
 
-## Sprint 03 - Issues 
+## Sprint 04 - Issues 
 * Issue #5: 
 * Issue #6: 
 * Issue #7: 
