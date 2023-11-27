@@ -9,11 +9,8 @@
 **Scrum diarios:** Dias Miércoles y Viernes 20hs
 
 ## Sprint 03 - Issues 
-* Issue #5: 
-* Issue #6: 
-* Issue #7: 
-* Issue #8: 
-
+* Issue #4: Conexion BDD PostgreSQL 
+* Issue #5: Alta Viaje 
 
 ## Scrum Diarios
  Miercoles 14/06
@@ -30,9 +27,9 @@
 
 Miercoles 21/06
 
-    * Que hicimos? Seguimos programando la entidad Vehiculo y ya lo podemos ver desde la interfaz.
-    * Que vamos a hacer en los proximos dias? Probar conexion con BD PostgreSQL y seguir trabajando en la relacion Usuario y Vehiculo.
-    * Algo impide que realicemos la tarea? No por el momento.
+    * Que hicimos? 
+    * Que vamos a hacer en los proximos dias? 
+    * Algo impide que realicemos la tarea? 
 
 Viernes 23/06
 
